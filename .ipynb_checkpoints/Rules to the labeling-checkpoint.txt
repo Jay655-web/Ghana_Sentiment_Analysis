@@ -1,0 +1,83 @@
+Great thinking! This is actually a key part of your research contribution. Let's define each label carefully with Ghanaian social media context in mind:
+
+---
+
+**1. Positive 😊**
+Comment expresses satisfaction, support, praise, hope or agreement.
+```
+Examples:
+- "Mahama will fix this economy, I trust him"
+- "Ghana is resilient, we will overcome"
+- "JoyNews always delivers great coverage"
+```
+
+---
+
+**2. Negative 😠**
+Comment expresses anger, frustration, disappointment, criticism or despair.
+```
+Examples:
+- "NPP destroyed this country completely"
+- "Everything is too expensive, we are suffering"
+- "These politicians don't care about us at all"
+```
+
+---
+
+**3. Neutral 😐**
+Comment states facts, asks questions or shares information without clear emotion.
+```
+Examples:
+- "The election results will be announced tomorrow"
+- "How much is a bag of rice now in Accra?"
+- "Mahama won with 56% of the votes"
+```
+
+---
+
+**4. Mixed 😕**
+Comment contains both positive and negative sentiments together. Very common in Ghanaian discourse.
+```
+Examples:
+- "NPP built roads but destroyed the economy"
+- "I like Mahama but I don't trust politicians"
+- "Things are hard but at least we had peaceful elections"
+```
+
+---
+
+**5. Irrelevant 🚫**
+Comment is off topic, spam, purely emoji, or unrelated to elections or cost of living.
+```
+Examples:
+- "First to comment 😂😂😂"
+- "Who else is watching this in 2025?"
+- "This woman is gorgeous 🤤"
+```
+
+---
+
+**Special Ghanaian Cases to watch for:**
+
+| Expression | What it means | Label |
+|---|---|---|
+| "Dey there" | Sarcastic dismissal | Negative |
+| "Eeei Ghana!" | Exasperated surprise | Negative/Mixed |
+| "Oow" | Emphasis/agreement | Depends on context |
+| "Massa" | Informal address | Depends on context |
+| "3y3 d3" (it is sweet) | Positive approval | Positive |
+| Excessive 😂 | Often sarcasm | Negative/Mixed |
+
+---
+
+**Confidence Scoring:**
+ 
+| Score |             Meaning                 |
+|-------|-------------------------------------|
+|   3   | Very confident in your label        |
+|   2   | Fairly confident but some ambiguity |
+|   1   | Unsure — flagged for review         |
+
+---
+
+This is your **annotation guide** — the foundation of your custom sentiment framework. This is what makes your study unique compared to standard Western NLP tools.
